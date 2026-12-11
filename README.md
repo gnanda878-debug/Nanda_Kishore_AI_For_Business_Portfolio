@@ -14,7 +14,7 @@ Nanda Kishore Gundlapally<br>
 
 ## AI Statement<br>
 
-I used Claude as a learning and writing aid across these projects. Claude helped me understand concepts, write parts of the code, and draft and grammatically refine my written answers. I used Gemini in Google Colab to help debug errors. I reviewed, ran, and checked all code and results myself, and I understood each step before including it in my work.<br>
+I used Claude as a learning and writing aid across these projects. Claude helped me understand concepts, write parts of the code, and draft and grammatically refine answers written by myself. I used Gemini in Google Colab to help debug errors. I reviewed, ran, and checked all code and results myself, and I understood each step before including it in my work.<br>
 
 ## Projects completed in this course<br>
 
